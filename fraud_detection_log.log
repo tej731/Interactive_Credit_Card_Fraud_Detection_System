@@ -1,0 +1,91 @@
+2. 🛡️ Wi-Fi Intrusion Detection System for Smart Homes
+Domain: Network Security + IoT
+Technologies:
+
+Python, Scapy, Tkinter
+
+Raspberry Pi with Wi-Fi adapter
+
+Firebase (for alerting)
+
+ML (Anomaly detection – Isolation Forest / KMeans)
+
+New Features:
+
+AI-based intrusion detection
+
+Mobile alerts via Firebase
+
+Visual network topology
+
+Voice alerts
+
+2. 📃 Blockchain-Based Certificate Verification
+Domain: Blockchain + Education
+Technologies:
+
+Solidity, Hardhat/Truffle
+
+IPFS (for certificates)
+
+React / HTML
+
+QR code with blockchain link
+
+New Features:
+
+QR code on printed certificate
+
+Certificate revocation system
+
+Multi-signer verification (college + university)
+
+Public verification portal
+
+
+
+
+✅ 4. AgroKami – Smart Farming Assistant
+Theme: AgriTech
+Goal: Help farmers monitor crops, predict yields, and optimize resources.
+
+🔧 Features:
+Drone/satellite image analysis for crop health
+
+Weather-based irrigation scheduling
+
+LSTM-based yield prediction
+
+Supply chain tracking via blockchain
+
+Farmer chatbot using Rasa
+
+⚙️ Tech Stack:
+Backend: FastAPI, PyTorch, scikit-learn, blockchain SDKs
+
+Frontend: Next.js, Material UI, Chart.js
+
+DB: MongoDB, IPFS
+
+✅ Unique Feature: AI + blockchain-enabled smart farming + advisory bot.
+
+
+
+
+AutoCodeSensei (Developer Tools)
+You've already chosen this! Here's a recap:
+
+Theme: Developer Tools
+Goal: Real-time, AI-powered code debugging and auto-fixing tool.
+
+Key Features:
+
+Error detection + explanation (XAI)
+
+Auto-fixes from AI (Codex or StarCoder)
+
+Works with Python, JS, Java, C++
+
+IDE plugin + code caching
+
+Feedback loop for improvement
